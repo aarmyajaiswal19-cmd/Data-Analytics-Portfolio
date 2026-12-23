@@ -14,7 +14,7 @@ Project 1: Global Electronics Retail Analytics
 Analyzed retail sales performance.
 Created interactive Power BI dashboards.
 Explored sales trends and business performance.
-Tools: Excel, Power BI.
+Tools: Excel, SQL, Power BI.
 
 Project 2: Candy Business Analytics – Sales & Profit Analysis
 Analyzed total sales and gross profit.
